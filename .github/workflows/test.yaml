@@ -27,8 +27,8 @@ jobs:
       pull-requests: write # the validation and tests comments
       actions: read # job links in the tests comment
     with:
-      terraform-version: "1.16.x"
-      tflint-version: "v0.64.0"
+      terraform-version: "1.17.x"
+      tflint-version: "v0.66.0"
       # a Dependabot pull request is judged before validation and the tests run it; an admitted one runs every
       # lane and gets its regenerated README committed (github-actions-terraform docs/Dependabot-admission.md)
       dependabot-admission-enabled: true
